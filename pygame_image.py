@@ -36,7 +36,7 @@ def main():
         if key_lst[pg.K_RIGHT]:
            vx = 1
            
-        
+        kk_rct.move_ip(vx, vy)
         x = tmr%3200
         screen.blit(bg_img, [-x, 0]) 
         screen.blit(bg_img2, [-x+1600, 0]) 
